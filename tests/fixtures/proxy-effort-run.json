@@ -1,0 +1,10 @@
+{
+  "qat": {
+    "dqi": 90,
+    "delivery_status": "PASS",
+    "human_active_minutes": 30,
+    "human_effort_source": "proxy",
+    "human_effort_coverage": 1,
+    "human_effort_confidence": 1
+  }
+}

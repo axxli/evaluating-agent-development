@@ -1,0 +1,8 @@
+{
+  "corrections": [
+    {"root_cause_id": "R1", "severity": "moderate", "attribution": "candidate", "detected_after_delivery": true, "in_window": true, "maturity_status": "mature"},
+    {"root_cause_id": "R1", "severity": "moderate", "attribution": "candidate", "detected_after_delivery": true, "in_window": true, "maturity_status": "mature"},
+    {"root_cause_id": "R2", "severity": "major", "attribution": "candidate", "detected_after_delivery": true, "in_window": true, "maturity_status": "mature"},
+    {"root_cause_id": "R3", "severity": "critical", "attribution": "scope_change", "detected_after_delivery": true, "in_window": true, "maturity_status": "mature"}
+  ]
+}

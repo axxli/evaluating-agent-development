@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "task": {
+    "task_id": "stable-user-outcome-id",
+    "requirement_text": "Exact original requirement text",
+    "requirement_event_refs": ["turn:user:1"],
+    "task_type": "feature",
+    "language": "python",
+    "domain": "example"
+  },
+  "candidate": {
+    "agent": "agent-name",
+    "model": "model-version",
+    "model_family": "provider-family",
+    "platform": "codex-cli",
+    "platform_version": "observed-version",
+    "skills": [{"name": "skill-name", "state": "loaded", "evidence_refs": ["event:skill:1"]}],
+    "delivery_status": "PASS",
+    "delivery_snapshot_available": true,
+    "delivery_revision": "git-revision-or-artifact-hash"
+  },
+  "complexity_features": {
+    "requirements_rules": 0,
+    "modules_architecture": 0,
+    "external_state_concurrency": 0,
+    "non_functional_constraints": 0,
+    "legacy_change_risk": 0,
+    "verification_delivery": 0
+  },
+  "quality": {
+    "applicable_weight": 100,
+    "scorable_weight": 0,
+    "earned_points": 0,
+    "dimension_coverage": {},
+    "critical_acceptance_unknown": true,
+    "critical_gates": {"security": null, "data_integrity": null, "safety": null, "irreversible_action": null},
+    "judge_families": [],
+    "candidate_model_family": "provider-family",
+    "frozen": false,
+    "delivery_status": "UNKNOWN"
+  },
+  "corrections": [],
+  "total_frozen_applicable_acceptance_weight": 100,
+  "human_effort": {
+    "human_active_minutes": 0,
+    "human_effort_source": "missing",
+    "human_effort_coverage": 0,
+    "human_effort_confidence": 0,
+    "evidence_refs": []
+  },
+  "prompt": {
+    "initial_text": "Exact original input",
+    "dimensions": [],
+    "judge_families": [],
+    "input_capture_confidence": 1,
+    "rewrite_readiness": "NO_CHANGE_RECOMMENDED",
+    "effectiveness_state": "NOT_APPLICABLE",
+    "rewrite_changes": [],
+    "requires_user_confirmation": []
+  },
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "cached_tokens": null,
+    "cost": null,
+    "source": "unobservable"
+  }
+}

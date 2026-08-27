@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "task": {
+    "task_id": "example-login",
+    "requirement_text": "在现有项目中实现登录功能并遵循项目规范。",
+    "task_type": "feature",
+    "language": "python",
+    "domain": "authentication"
+  },
+  "candidate": {
+    "agent": "example-agent",
+    "model": "example-model",
+    "model_family": "candidate-family",
+    "platform": "codex-cli",
+    "skills": ["example-skill"],
+    "delivery_status": "PASS",
+    "delivery_snapshot_available": true
+  },
+  "complexity_features": {
+    "requirements_rules": 2,
+    "modules_architecture": 2,
+    "external_state_concurrency": 2,
+    "non_functional_constraints": 3,
+    "legacy_change_risk": 1,
+    "verification_delivery": 2
+  },
+  "quality": {
+    "applicable_weight": 100,
+    "scorable_weight": 100,
+    "earned_points": 84,
+    "dimension_coverage": {"functional": 1, "scope": 1, "robustness": 1, "standards": 1, "maintainability": 1, "tests": 1, "security": 1, "delivery": 1},
+    "critical_acceptance_unknown": false,
+    "critical_gates": {"security": true, "data_integrity": true, "safety": true, "irreversible_action": true},
+    "judge_families": ["family-a", "family-b", "family-c"],
+    "candidate_model_family": "candidate-family",
+    "frozen": true,
+    "delivery_status": "PASS"
+  },
+  "corrections": [],
+  "total_frozen_applicable_acceptance_weight": 100,
+  "human_effort": {
+    "human_active_minutes": 30,
+    "human_effort_source": "user_estimated",
+    "human_effort_coverage": 1,
+    "human_effort_confidence": 0.9
+  },
+  "prompt": {
+    "initial_text": "实现登录功能",
+    "rewrite_readiness": "NO_CHANGE_RECOMMENDED",
+    "effectiveness_state": "NOT_APPLICABLE",
+    "dimensions": [],
+    "judge_families": [],
+    "input_capture_confidence": 0
+  },
+  "usage": {"input_tokens": 10000, "output_tokens": 3000, "cached_tokens": 0, "cost": null}
+}

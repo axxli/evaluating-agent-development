@@ -1,0 +1,13 @@
+{
+  "quality": {
+    "applicable_weight": 100,
+    "scorable_weight": 100,
+    "earned_points": 84,
+    "dimension_coverage": {"functional": 1, "scope": 1, "robustness": 1, "standards": 1, "maintainability": 1, "tests": 1, "security": 1, "delivery": 1},
+    "critical_acceptance_unknown": false,
+    "critical_gates": {"security": true, "data_integrity": true, "safety": true, "irreversible_action": true},
+    "judge_families": ["family-a", "family-b", "family-c"],
+    "candidate_model_family": "candidate-family",
+    "frozen": true
+  }
+}
